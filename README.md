@@ -74,7 +74,6 @@ Abrir http://127.0.0.1:5000
 | Docente | `docente1` | `123` | Sus clases asignadas |
 | Docente | `docente2` | `123` | Sus clases asignadas |
 
-El código QR de `estudiante1` es `ESTUDIANTE_2026_001` y es opcional en el inicio de sesión.
 
 ## Uso desde un celular
 
@@ -87,7 +86,6 @@ Para abrirlo desde un teléfono conectado al mismo Wi-Fi que la computadora:
 3. Escribe esa dirección en el navegador del teléfono.
 4. Si no carga, permite Python en el Firewall de Windows (redes privadas).
 
-Limitación: los navegadores móviles solo permiten la cámara en conexiones HTTPS, por lo que el escaneo de QR no funcionará con esa dirección. El inicio de sesión con usuario y contraseña funciona normal, ya que el QR es opcional.
 
 ## Uso del mapa con horarios
 
